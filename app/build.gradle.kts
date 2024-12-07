@@ -66,3 +66,7 @@ dependencies {
     //Controles de navegacion
     implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
